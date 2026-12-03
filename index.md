@@ -18,10 +18,10 @@ Until then it carries the status "under review".
 
 | Item | What it checks | Status |
 |------|----------------|--------|
-| [edge-reference-check](https://revenue7-eng.github.io/edge-reference-check/catalog/) | What each edge operating system publishes that a buyer can verify for themselves | listed, [review of 2026-12-04](reviews/edge-reference-check.html) |
+| [edge-reference-check](https://revenue7-eng.github.io/edge-reference-check/catalog/) | What each edge operating system publishes that a buyer can verify for themselves | listed, [review at `3ccca46`](reviews/edge-reference-check.html) |
 
 ## Checks of published claims
 
 | Item | What it checks | Status |
 |------|----------------|--------|
-| [Reading proofs](https://revenue7-eng.github.io/reading-proofs/) | Published proofs, read step by step against their own definitions and sources | under review, [review of 2026-12-04](reviews/reading-proofs.html) |
+| [Reading proofs](https://revenue7-eng.github.io/reading-proofs/) | Published proofs, read step by step against their own definitions and sources | under review, [review at `37d91d3`](reviews/reading-proofs.html) |

@@ -6,7 +6,7 @@ nav_order: 2
 # How an item gets in
 
 1. **Repeatable without us.** The item publishes its inputs, the exact procedure or command, and the output it expects. If a reader has to ask us anything to repeat it, the item is not ready.
-2. **Dated verdicts.** Every verdict carries the date it was computed. A verdict that has not been recomputed shows its age. Recomputation is automated wherever the inputs allow it.
+2. **Pinned verdicts.** Every verdict names exactly what it checked (a commit, a release tag, a file hash) and the revision of the check that produced it. The date is recorded too, because it says when outside sources were observed, but it does not identify the verdict. A verdict about an older revision says so. Recomputation is automated wherever the inputs allow it.
 3. **Limits in writing.** Each item has a section that says what the check does not prove.
 4. **Known errors stay visible.** When we find an error, we publish it with the item, together with the correction and its date. Nothing is replaced silently.
 5. **A check that can fail.** Where possible, the item ships with a deliberately altered input that the check must reject, so a reader can watch it fail.
