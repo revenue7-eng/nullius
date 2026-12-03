@@ -18,7 +18,7 @@ Until then it carries the status "under review".
 
 | Item | What it checks | Status |
 |------|----------------|--------|
-| [edge-reference-check](https://revenue7-eng.github.io/edge-reference-check/catalog/) | What each edge operating system publishes that a buyer can verify for themselves | under review |
+| [edge-reference-check](https://revenue7-eng.github.io/edge-reference-check/catalog/) | What each edge operating system publishes that a buyer can verify for themselves | listed, [review of 2026-12-04](reviews/edge-reference-check.html) |
 
 ## Checks of published claims
 
