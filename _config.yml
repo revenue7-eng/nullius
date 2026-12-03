@@ -1,0 +1,9 @@
+title: Nullius
+description: Nullius in verba. Checks you can repeat without taking our word for it.
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+baseurl: "/nullius"
+url: "https://revenue7-eng.github.io"
+search_enabled: true
+footer_content: 'Corrections: <a href="https://github.com/revenue7-eng/nullius/issues">open an issue</a>.'
