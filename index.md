@@ -24,4 +24,4 @@ Until then it carries the status "under review".
 
 | Item | What it checks | Status |
 |------|----------------|--------|
-| [Reading proofs](https://revenue7-eng.github.io/reading-proofs/) | Published proofs, read step by step against their own definitions and sources | under review |
+| [Reading proofs](https://revenue7-eng.github.io/reading-proofs/) | Published proofs, read step by step against their own definitions and sources | under review, [review of 2026-12-04](reviews/reading-proofs.html) |
